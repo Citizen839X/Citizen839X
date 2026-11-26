@@ -61,19 +61,19 @@ A selection of 3D models created in Blender over the last 8 years. All models ar
 
 ## Software & Technical Stack
 
-* **2D Vector & Graphic Design:** Adobe Illustrator, Adobe Photoshop, VectorCraft, PhotoCraft, Inkscape, Corel Painter, MyPaint, Krita
-* **3D Modeling & Pipeline:** Blender (Hard-Surface, Sculpting, UV Mapping, Texture Painting)
-* **Game Development:** Godot Engine (GDScript, 2D Frame-by-Frame Sprites, 3D Environments)
-* **Virtualization & OS:** openSUSE Linux, Debian/Ubuntu, Windows, macOS | Virtual Machine Manager (QEMU/KVM powered by libvirt)
-* **Office & Productivity:** LibreOffice Suite, Microsoft Office Suite
+- **2D Vector & Graphic Design:** Adobe Illustrator, Adobe Photoshop, VectorCraft, PhotoCraft, Inkscape, Corel Painter, MyPaint, Krita
+- **3D Modeling & Pipeline:** Blender (Hard-Surface, Sculpting, UV Mapping, Texture Painting)
+- **Game Development:** Godot Engine (GDScript, 2D Frame-by-Frame Sprites, 3D Environments)
+- **Virtualization & OS:** openSUSE Linux, Debian/Ubuntu, Windows, macOS | Virtual Machine Manager (QEMU/KVM powered by libvirt)
+- **Office & Productivity:** LibreOffice Suite, Microsoft Office Suite
 
 ---
 
 ## My Store & Additional Projects
 
-* 🎲 **[Cults3D Profile](https://cults3d.com/en/users/SitaroArtworks/3d-models):** Welcome to my 3D asset store for printing with more than 180 design!
-* 🖌️ **[SitaroArtworks-Essentials](https://github.com/Citizen839X/SitaroArtworks-Essentials):** Open-source SVG brush & vector stroke collection
-* 🎮 **[DGS-X](https://github.com/Citizen839X/DGS-X-Desktop-Gamepad-System---XInput-):** Universal gamepad-to-mouse emulator written in Python & PySide6
+- 🎲 **[Cults3D Profile](https://cults3d.com/en/users/SitaroArtworks/3d-models):** Welcome to my 3D asset store for printing with more than 180 design!
+- 🖌️ **[SitaroArtworks-Essentials](https://github.com/Citizen839X/SitaroArtworks-Essentials):** Open-source SVG brush & vector stroke collection
+- 🎮 **[DGS-X](https://github.com/Citizen839X/DGS-X-Desktop-Gamepad-System---XInput-):** Universal gamepad-to-mouse emulator written in Python & PySide6
 
 ---
 
@@ -84,6 +84,11 @@ For commissions, freelancing, or collaboration opportunities, feel free to reach
   <br/>
   <a href="mailto:carlositaro@tiscali.it">
     <img src="https://img.shields.io/badge/Contact_Me-Email-3b91f6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Contact"/>
+  </a>
+  <br/>
+  <br/>
+  <a href="https://ko-fi.com/sitaroartworks/goal?g=1">
+    <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="ko-fi"/>
   </a>
   <br/>
 </p>
