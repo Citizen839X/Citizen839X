@@ -5,7 +5,7 @@ Welcome to my portfolio!
 
 - I am an independent creator with over 15 years of experience in 2D vector illustration and 8+ years in 3D modeling and 3D prints
 - Open source supporter. GNU/Linux based system appreciator. Occasional Game Lead Developer. General critical thinker.
-- Not an activist, though my ESTA was permanently revoked in 2013—likely due to my views on multiculturalism and opposition to tyranny in all its forms.
+- Not an activist, though my ESTA was permanently revoked in 2013—likely due to my views on multiculturalism and opposition to tyranny in all its forms. As a result, I am not available for travel to the US, while remaining fully open to international remote collaborations.
 - I believe in bridges, not walls, guided by Nikola Tesla's wisdom.
 
 ---
